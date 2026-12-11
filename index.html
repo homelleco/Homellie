@@ -1,277 +1,240 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HOMELLIE</title>
-<meta name="description" content="HOMELLIE: hand-picked home, kitchen and gift finds, with videos and links.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #0f0d0a;
-    --surface: #1a1712;
-    --surface-2: #231f18;
-    --text: #f5efe4;
-    --muted: #a89f8c;
-    --gold: #d4a84b;
-    --gold-soft: #f0d28a;
-    --border: rgba(212, 168, 75, 0.18);
-    color-scheme: dark;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    background: var(--bg); color: var(--text);
-    font-family: Inter, system-ui, -apple-system, sans-serif;
-    line-height: 1.6; min-height: 100vh;
-  }
-  a { color: inherit; }
-  h1, h2, h3, .brand-name { font-family: "Playfair Display", Georgia, serif; font-weight: 400; }
+<title>HOMELLIE | Little Finds. Lovely Living.</title>
+<meta name="description" content="Discover thoughtful finds for home, kitchen and everyday style with HOMELLIE.">
 
-  header.site {
-    position: sticky; top: 0; z-index: 5;
-    background: var(--bg); border-bottom: 1px solid var(--border);
-    padding: 1rem 1.25rem;
-    display: flex; align-items: center; justify-content: space-between;
-    gap: 1rem; flex-wrap: wrap;
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --wine: #702b3b;
+  --wine-dark: #4b1928;
+  --white: #ffffff;
+  --cream: #faf7f5;
+  --text: #292126;
+  --muted: #786d71;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, sans-serif;
+  background: var(--white);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header {
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee6e8;
+}
+
+.logo {
+  color: var(--wine);
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+  letter-spacing: 4px;
+  text-decoration: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--wine);
+  margin-left: 22px;
+  font-size: 13px;
+}
+
+.hero {
+  min-height: 470px;
+  padding: 100px 20px;
+  background: var(--cream);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.eyebrow {
+  color: var(--wine);
+  letter-spacing: 4px;
+  font-size: 11px;
+  margin-bottom: 22px;
+}
+
+h1, h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  max-width: 750px;
+  line-height: 1.2;
+  color: var(--wine-dark);
+}
+
+.hero p {
+  color: var(--muted);
+  margin-top: 20px;
+  max-width: 480px;
+}
+
+.button {
+  display: inline-block;
+  background: var(--wine);
+  color: white;
+  padding: 13px 30px;
+  margin-top: 30px;
+  border-radius: 3px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+main {
+  max-width: 1050px;
+  margin: auto;
+  padding: 75px 22px;
+}
+
+section {
+  margin-bottom: 75px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.section-heading h2 {
+  font-size: 35px;
+  color: var(--wine-dark);
+}
+
+.section-heading p {
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+.empty {
+  text-align: center;
+  background: var(--cream);
+  padding: 45px 20px;
+  color: var(--muted);
+  border: 1px solid #eee6e8;
+}
+
+.about {
+  text-align: center;
+  background: var(--cream);
+  padding: 55px 25px;
+}
+
+.about h2 {
+  color: var(--wine);
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.about p {
+  max-width: 570px;
+  margin: auto;
+  color: var(--muted);
+}
+
+footer {
+  padding: 30px 15px;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid #eee6e8;
+  font-size: 12px;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
   }
-  .brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; }
-  .brand-mark {
-    width: 36px; height: 36px; border-radius: 8px;
-    background: linear-gradient(135deg, var(--gold), var(--gold-soft));
-    color: #1a1407; display: grid; place-items: center; font-weight: 600;
+
+  nav a {
+    margin: 0 8px;
   }
-  .brand-name { font-size: 1.25rem; letter-spacing: .18em; }
-  nav.cats { display: flex; gap: 1.1rem; flex-wrap: wrap; font-size: .9rem; }
-  nav.cats a { color: var(--muted); text-decoration: none; }
-  nav.cats a:hover { color: var(--gold); }
 
   .hero {
-    padding: 4.5rem 1.25rem 3.5rem; text-align: center;
-    border-bottom: 1px solid var(--border);
-    background: radial-gradient(ellipse at top, var(--surface-2), var(--bg) 70%);
+    min-height: 400px;
   }
-  .eyebrow { text-transform: uppercase; letter-spacing: .3em; font-size: .75rem; color: var(--gold); margin-bottom: 1rem; }
-  .hero h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.15; max-width: 18ch; margin: 0 auto 1.1rem; }
-  .hero p { color: var(--muted); max-width: 52ch; margin: 0 auto 2rem; }
-  .btn {
-    display: inline-block; padding: .8rem 1.6rem; background: var(--gold); color: #1a1407;
-    text-decoration: none; border-radius: 999px; font-weight: 600; font-size: .95rem;
-  }
-  .btn:hover { background: var(--gold-soft); }
-
-  main { max-width: 1140px; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
-  section { margin-bottom: 3.5rem; }
-  .section-head { margin-bottom: 1.6rem; }
-  .section-head h2 { font-size: 1.8rem; }
-  .section-head p { color: var(--muted); font-size: .92rem; }
-
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1.25rem; }
-  .card {
-    background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
-    overflow: hidden; display: flex; flex-direction: column;
-    transition: transform .2s ease, border-color .2s ease;
-  }
-  .card:hover { transform: translateY(-3px); border-color: var(--gold); }
-  .thumb {
-    aspect-ratio: 4 / 3; background: linear-gradient(135deg, var(--surface-2), var(--bg));
-    display: grid; place-items: center; font-size: 3rem; overflow: hidden;
-  }
-  .thumb img { width: 100%; height: 100%; object-fit: cover; }
-  .card-body { padding: 1.2rem 1.25rem 1.4rem; display: flex; flex-direction: column; gap: .5rem; flex: 1; }
-  .tag { font-size: .7rem; text-transform: uppercase; letter-spacing: .15em; color: var(--gold); }
-  .card h3 { font-size: 1.15rem; line-height: 1.3; }
-  .card p { color: var(--muted); font-size: .92rem; flex: 1; }
-  .card .row { display: flex; justify-content: space-between; align-items: center; margin-top: .8rem; font-size: .9rem; }
-  .price { font-weight: 600; }
-  .shop { color: var(--gold); text-decoration: none; font-weight: 600; }
-  .shop:hover { text-decoration: underline; }
-
-  .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.25rem; }
-  .video { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; }
-  .video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
-  .video h3 { font-size: 1rem; padding: .9rem 1.1rem 1.1rem; }
-
-  .links { display: flex; gap: .8rem; flex-wrap: wrap; }
-  .links a {
-    border: 1px solid var(--gold); color: var(--gold); text-decoration: none;
-    padding: .6rem 1.2rem; border-radius: 999px; font-size: .9rem;
-  }
-  .links a:hover { background: var(--gold); color: #1a1407; }
-
-  .about {
-    padding: 2.5rem 1.75rem; background: var(--surface);
-    border: 1px solid var(--border); border-radius: 18px; text-align: center;
-  }
-  .about h2 { font-size: 1.7rem; margin-bottom: .8rem; }
-  .about p { color: var(--muted); max-width: 60ch; margin: 0 auto; }
-
-  footer {
-    border-top: 1px solid var(--border); padding: 2rem 1.25rem;
-    text-align: center; color: var(--muted); font-size: .8rem; line-height: 1.7;
-  }
-  footer .disclosure { max-width: 70ch; margin: 0 auto .8rem; }
-  .empty { color: var(--muted); font-size: .95rem; }
-
-  @media (max-width: 640px) {
-    header.site { flex-direction: column; align-items: flex-start; }
-    .hero { padding: 3rem 1.25rem 2.5rem; }
-  }
+}
 </style>
 </head>
+
 <body>
 
-<header class="site">
-  <a class="brand" href="#top">
-    <span class="brand-mark">H</span>
-    <span class="brand-name">HOMELLIE</span>
-  </a>
-  <nav class="cats">
-    <a href="#products">Products</a>
-    <a href="#videos">Videos</a>
-    <a href="#links">Links</a>
+<header>
+  <a href="#" class="logo">HOMELLIE</a>
+
+  <nav>
+    <a href="#discover">Discover</a>
     <a href="#about">About</a>
   </nav>
 </header>
 
-<section class="hero" id="top">
-  <div class="eyebrow">Curated for everyday living</div>
-  <h1 id="hero-title">Quality pieces that make a house feel like home</h1>
-  <p id="hero-text">A hand-picked selection of genuine, well-made products we would use ourselves.</p>
-  <a class="btn" href="#products">Shop the picks</a>
+<section class="hero">
+  <div class="eyebrow">LITTLE FINDS. LOVELY LIVING.</div>
+
+  <h1>Discover the little things that make life better.</h1>
+
+  <p>
+    Thoughtful discoveries for your home, everyday essentials
+    and personal style.
+  </p>
+
+  <a href="#discover" class="button">Explore HOMELLIE</a>
 </section>
 
 <main>
 
-  <section id="products">
-    <div class="section-head">
-      <h2>Products</h2>
-      <p>Everything below links to Amazon.</p>
-    </div>
-    <div class="grid" id="product-grid"></div>
-  </section>
+<section id="discover">
+  <div class="section-heading">
+    <h2>Discover Our Finds</h2>
+    <p>A collection of thoughtful discoveries is coming soon.</p>
+  </div>
 
-  <section id="videos">
-    <div class="section-head">
-      <h2>Videos</h2>
-      <p>Watch how the products look and work.</p>
-    </div>
-    <div class="video-grid" id="video-grid"></div>
-  </section>
+  <div class="empty">
+    <p>Something lovely is on its way.</p>
+  </div>
+</section>
 
-  <section id="links">
-    <div class="section-head">
-      <h2>Follow HOMELLIE</h2>
-    </div>
-    <div class="links" id="link-list"></div>
-  </section>
+<section class="about" id="about">
+  <h2>Welcome to HOMELLIE</h2>
 
-  <section class="about" id="about">
-    <h2>Why HOMELLIE</h2>
-    <p>We only feature genuine, quality products that add real value to everyday life. No filler, no low-grade items.</p>
-  </section>
+  <p>
+    HOMELLIE is all about discovering thoughtful products
+    for everyday living. From home essentials to personal
+    style, we believe the little things make a difference.
+  </p>
+</section>
 
 </main>
 
 <footer>
-  <p class="disclosure">HOMELLIE is a participant in the Amazon Services LLC Associates Program. As an Amazon Associate, we earn from qualifying purchases. Some videos and posts may contain affiliate links, which are marked as such.</p>
-  <p>&copy; <span id="year"></span> HOMELLIE. All rights reserved.</p>
+  <p>© <span id="year"></span> HOMELLIE. All rights reserved.</p>
+  <p>Little Finds. Lovely Living.</p>
 </footer>
 
 <script>
-/* ==========================================================
-   EDIT EVERYTHING BELOW THIS LINE. The design doesn't change.
-   ========================================================== */
-
-const SITE = {
-  heroTitle: "Quality pieces that make a house feel like home",
-  heroText: "A hand-picked selection of genuine, well-made products we would use ourselves.",
-};
-
-// Products: add, remove, or edit items. Keep the commas between items.
-// image: optional full web address to a picture (leave "" to show the emoji)
-const PRODUCTS = [
-  {
-    name: "Soy Wax Scented Candle Set",
-    category: "Home",
-    description: "Clean-burning, long-lasting candles with a warm, understated scent.",
-    price: "$24.99",
-    emoji: "🕯️",
-    image: "",
-    link: "https://www.amazon.com/dp/REPLACE_ASIN?tag=YOURTAG-20",
-  },
-  {
-    name: "Ceramic Plant Pot with Drainage",
-    category: "Home",
-    description: "Minimal matte finish with a bamboo tray. Suits most indoor plants.",
-    price: "$18.50",
-    emoji: "🪴",
-    image: "",
-    link: "https://www.amazon.com/dp/REPLACE_ASIN?tag=YOURTAG-20",
-  },
-  {
-    name: "Double-Wall Insulated Mug",
-    category: "Kitchen",
-    description: "Keeps coffee hot for hours and stays cool to the touch.",
-    price: "$15.00",
-    emoji: "☕",
-    image: "",
-    link: "https://www.amazon.com/dp/REPLACE_ASIN?tag=YOURTAG-20",
-  },
-];
-
-// Videos: paste the code from a YouTube link.
-// Example: https://www.youtube.com/watch?v=abc123xyz  -> the code is abc123xyz
-const VIDEOS = [
-  {
-    title: "Product walkthrough",
-    youtubeId: "dQw4w9WgXcQ",
-  },
-];
-
-// Social and website links. Leave a value as "" to hide that button.
-const LINKS = [
-  { label: "Instagram", url: "https://instagram.com/YOUR_HANDLE" },
-  { label: "YouTube", url: "https://youtube.com/@YOUR_CHANNEL" },
-  { label: "Website", url: "" },
-];
-
-/* ========================= DO NOT EDIT BELOW ========================= */
-
-function esc(s) {
-  return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-}
-
-document.getElementById("hero-title").textContent = SITE.heroTitle;
-document.getElementById("hero-text").textContent = SITE.heroText;
-document.getElementById("year").textContent = new Date().getFullYear();
-
-const productGrid = document.getElementById("product-grid");
-productGrid.innerHTML = PRODUCTS.length ? PRODUCTS.map(p => `
-  <article class="card">
-    <div class="thumb">${p.image ? `<img src="${esc(p.image)}" alt="${esc(p.name)}">` : esc(p.emoji || "🛍️")}</div>
-    <div class="card-body">
-      <span class="tag">${esc(p.category)}</span>
-      <h3>${esc(p.name)}</h3>
-      <p>${esc(p.description)}</p>
-      <div class="row">
-        <span class="price">${esc(p.price)}</span>
-        <a class="shop" href="${esc(p.link)}" target="_blank" rel="noopener sponsored">Shop on Amazon →</a>
-      </div>
-    </div>
-  </article>`).join("") : '<p class="empty">Products coming soon.</p>';
-
-const videoGrid = document.getElementById("video-grid");
-videoGrid.innerHTML = VIDEOS.length ? VIDEOS.map(v => `
-  <div class="video">
-    <iframe src="https://www.youtube.com/embed/${esc(v.youtubeId)}" title="${esc(v.title)}" allowfullscreen loading="lazy"></iframe>
-    <h3>${esc(v.title)}</h3>
-  </div>`).join("") : '<p class="empty">Videos coming soon.</p>';
-
-const linkList = document.getElementById("link-list");
-linkList.innerHTML = LINKS.filter(l => l.url).map(l =>
-  `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("")
-  || '<p class="empty">Links coming soon.</p>';
+document.getElementById("year").textContent =
+  new Date().getFullYear();
 </script>
 
 </body>
