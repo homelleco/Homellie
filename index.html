@@ -2,240 +2,781 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HOMELLIE | Little Finds. Lovely Living.</title>
-<meta name="description" content="Discover thoughtful finds for home, kitchen and everyday style with HOMELLIE.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#3A2922">
 
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <title>HOMELLIE | Thoughtful Finds for Everyday Living</title>
+  <meta name="description" content="Discover thoughtful finds for your home, lifestyle and personal style with HOMELLIE.">
 
-<style>
-:root {
-  --wine: #702b3b;
-  --wine-dark: #4b1928;
-  --white: #ffffff;
-  --cream: #faf7f5;
-  --text: #292126;
-  --muted: #786d71;
-}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+  <style>
+    :root {
+      --espresso: #3A2922;
+      --cream: #E6DFD3;
+      --chestnut: #5D3E22;
+      --sand: #D1C7B7;
+      --gold-light: #E6C280;
+      --gold: #B68D40;
+      --gold-dark: #9E7238;
+      --white: #F8F5EF;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+    }
 
-body {
-  font-family: Inter, sans-serif;
-  background: var(--white);
-  color: var(--text);
-  line-height: 1.6;
-}
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-header {
-  padding: 22px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid #eee6e8;
-}
+    html {
+      scroll-behavior: smooth;
+    }
 
-.logo {
-  color: var(--wine);
-  font-family: "Playfair Display", serif;
-  font-size: 27px;
-  letter-spacing: 4px;
-  text-decoration: none;
-}
+    body {
+      background: var(--cream);
+      color: var(--espresso);
+      font-family: var(--sans);
+      line-height: 1.6;
+    }
 
-nav a {
-  text-decoration: none;
-  color: var(--wine);
-  margin-left: 22px;
-  font-size: 13px;
-}
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-.hero {
-  min-height: 470px;
-  padding: 100px 20px;
-  background: var(--cream);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-}
+    .gold-line {
+      height: 2px;
+      background: linear-gradient(
+        90deg,
+        var(--gold-dark),
+        var(--gold-light),
+        var(--gold)
+      );
+    }
 
-.eyebrow {
-  color: var(--wine);
-  letter-spacing: 4px;
-  font-size: 11px;
-  margin-bottom: 22px;
-}
+    /* HEADER */
 
-h1, h2 {
-  font-family: "Playfair Display", serif;
-  font-weight: 400;
-}
+    header {
+      background: var(--espresso);
+      color: var(--cream);
+      padding: 20px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(230, 194, 128, 0.3);
+    }
 
-.hero h1 {
-  font-size: clamp(38px, 6vw, 65px);
-  max-width: 750px;
-  line-height: 1.2;
-  color: var(--wine-dark);
-}
+    .logo {
+      font-size: 27px;
+      font-weight: 700;
+      letter-spacing: 5px;
+    }
 
-.hero p {
-  color: var(--muted);
-  margin-top: 20px;
-  max-width: 480px;
-}
+    .logo span {
+      color: var(--gold-light);
+    }
 
-.button {
-  display: inline-block;
-  background: var(--wine);
-  color: white;
-  padding: 13px 30px;
-  margin-top: 30px;
-  border-radius: 3px;
-  text-decoration: none;
-  font-size: 13px;
-}
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 34px;
+    }
 
-main {
-  max-width: 1050px;
-  margin: auto;
-  padding: 75px 22px;
-}
+    nav a {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--cream);
+      transition: color 0.3s;
+    }
 
-section {
-  margin-bottom: 75px;
-}
+    nav a:hover {
+      color: var(--gold-light);
+    }
 
-.section-heading {
-  text-align: center;
-  margin-bottom: 30px;
-}
+    .nav-cta {
+      border: 1px solid var(--gold);
+      padding: 10px 17px;
+    }
 
-.section-heading h2 {
-  font-size: 35px;
-  color: var(--wine-dark);
-}
+    /* HERO */
 
-.section-heading p {
-  color: var(--muted);
-  margin-top: 8px;
-}
+    .hero {
+      min-height: 650px;
+      background:
+        radial-gradient(ellipse at 85% 25%, rgba(182, 141, 64, 0.16), transparent 35%),
+        radial-gradient(ellipse at 10% 90%, rgba(93, 62, 34, 0.5), transparent 45%),
+        var(--espresso);
+      color: var(--cream);
+      display: flex;
+      align-items: center;
+      padding: 100px 10%;
+      position: relative;
+      overflow: hidden;
+    }
 
-.empty {
-  text-align: center;
-  background: var(--cream);
-  padding: 45px 20px;
-  color: var(--muted);
-  border: 1px solid #eee6e8;
-}
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 390px;
+      height: 390px;
+      border: 1px solid rgba(230, 194, 128, 0.2);
+      border-radius: 50%;
+      right: -100px;
+      bottom: -130px;
+      box-shadow:
+        0 0 0 35px rgba(230, 194, 128, 0.025),
+        0 0 0 75px rgba(230, 194, 128, 0.02);
+    }
 
-.about {
-  text-align: center;
-  background: var(--cream);
-  padding: 55px 25px;
-}
+    .hero-content {
+      max-width: 700px;
+      position: relative;
+      z-index: 1;
+    }
 
-.about h2 {
-  color: var(--wine);
-  font-size: 34px;
-  margin-bottom: 15px;
-}
+    .eyebrow {
+      color: var(--gold-light);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 25px;
+    }
 
-.about p {
-  max-width: 570px;
-  margin: auto;
-  color: var(--muted);
-}
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(48px, 7vw, 83px);
+      font-weight: 400;
+      line-height: 1.12;
+      margin-bottom: 25px;
+    }
 
-footer {
-  padding: 30px 15px;
-  text-align: center;
-  color: var(--muted);
-  border-top: 1px solid #eee6e8;
-  font-size: 12px;
-}
+    .hero h1 em {
+      color: var(--gold-light);
+      font-weight: 400;
+    }
 
-@media(max-width:600px) {
-  header {
-    flex-direction: column;
-    gap: 15px;
-  }
+    .hero-description {
+      max-width: 490px;
+      color: var(--sand);
+      font-size: 15px;
+      line-height: 1.9;
+      margin-bottom: 38px;
+    }
 
-  nav a {
-    margin: 0 8px;
-  }
+    .gold-button {
+      display: inline-block;
+      padding: 15px 28px;
+      color: var(--espresso);
+      background: linear-gradient(
+        110deg,
+        var(--gold-dark),
+        var(--gold-light),
+        var(--gold)
+      );
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
 
-  .hero {
-    min-height: 400px;
-  }
-}
-</style>
+    .gold-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(230, 194, 128, 0.2);
+    }
+
+    .hero-note {
+      display: block;
+      margin-top: 45px;
+      color: var(--sand);
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    /* INTRO */
+
+    .intro {
+      padding: 95px 8%;
+      text-align: center;
+      background: var(--cream);
+    }
+
+    .section-label {
+      color: var(--gold-dark);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 17px;
+    }
+
+    .intro h2,
+    .section-heading {
+      font-family: var(--serif);
+      font-size: clamp(32px, 4vw, 48px);
+      font-weight: 400;
+      line-height: 1.25;
+    }
+
+    .intro p {
+      max-width: 620px;
+      margin: 22px auto 0;
+      color: #76675B;
+      font-size: 14px;
+      line-height: 1.9;
+    }
+
+    .ornament {
+      width: 65px;
+      height: 1px;
+      background: linear-gradient(90deg, var(--gold-dark), var(--gold-light));
+      margin: 27px auto;
+    }
+
+    /* CATEGORY SECTION */
+
+    .categories {
+      background: var(--cream);
+      padding: 35px 7% 110px;
+    }
+
+    .section-top {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      max-width: 1250px;
+      margin: auto;
+    }
+
+    .category-card {
+      min-height: 390px;
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+      border: 1px solid rgba(93, 62, 34, 0.15);
+      background: var(--chestnut);
+      color: var(--cream);
+      transition: transform 0.35s;
+    }
+
+    .category-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .category-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      transition: transform 0.6s;
+    }
+
+    .category-card:hover::before {
+      transform: scale(1.06);
+    }
+
+    .home-card::before {
+      background:
+        radial-gradient(ellipse at 50% 35%, rgba(230, 194, 128, 0.35), transparent 38%),
+        linear-gradient(145deg, #806044, #3A2922 75%);
+    }
+
+    .lifestyle-card::before {
+      background:
+        radial-gradient(ellipse at 75% 25%, rgba(230, 194, 128, 0.3), transparent 35%),
+        linear-gradient(145deg, #8A7258, #493426 75%);
+    }
+
+    .fashion-card::before {
+      background:
+        radial-gradient(ellipse at 35% 25%, rgba(209, 199, 183, 0.28), transparent 35%),
+        linear-gradient(145deg, #695044, #30221D 75%);
+    }
+
+    .category-number {
+      position: absolute;
+      top: 22px;
+      right: 24px;
+      color: rgba(230, 223, 211, 0.6);
+      font-family: var(--serif);
+      font-size: 18px;
+    }
+
+    .category-card .section-label {
+      color: var(--gold-light);
+      margin-bottom: 9px;
+    }
+
+    .category-card h3 {
+      font-family: var(--serif);
+      font-size: 34px;
+      font-weight: 400;
+      margin-bottom: 8px;
+    }
+
+    .category-card p {
+      color: var(--sand);
+      font-size: 12px;
+      line-height: 1.8;
+      max-width: 260px;
+    }
+
+    .category-link {
+      display: inline-block;
+      margin-top: 22px;
+      color: var(--gold-light);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .category-link span {
+      margin-left: 8px;
+    }
+
+    /* FEATURE BAND */
+
+    .feature {
+      background: var(--espresso);
+      color: var(--cream);
+      padding: 105px 8%;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .feature::before,
+    .feature::after {
+      content: "";
+      position: absolute;
+      width: 180px;
+      height: 180px;
+      border: 1px solid rgba(230, 194, 128, 0.16);
+      transform: rotate(45deg);
+    }
+
+    .feature::before {
+      left: -115px;
+      top: 30px;
+    }
+
+    .feature::after {
+      right: -115px;
+      bottom: 30px;
+    }
+
+    .feature h2 {
+      max-width: 700px;
+      margin: auto;
+      font-family: var(--serif);
+      font-size: clamp(35px, 5vw, 57px);
+      font-weight: 400;
+      line-height: 1.3;
+    }
+
+    .feature h2 span {
+      color: var(--gold-light);
+    }
+
+    .feature p {
+      max-width: 550px;
+      margin: 22px auto 32px;
+      color: var(--sand);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    .outline-button {
+      display: inline-block;
+      padding: 14px 25px;
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .outline-button:hover {
+      background: var(--gold);
+      color: var(--espresso);
+    }
+
+    /* ABOUT */
+
+    .about {
+      padding: 105px 8%;
+      background: var(--cream);
+      text-align: center;
+    }
+
+    .about-inner {
+      max-width: 760px;
+      margin: auto;
+    }
+
+    .about h2 {
+      font-family: var(--serif);
+      font-size: clamp(35px, 4vw, 48px);
+      font-weight: 400;
+    }
+
+    .about p {
+      margin-top: 24px;
+      color: #76675B;
+      font-size: 14px;
+      line-height: 2;
+    }
+
+    .signature {
+      margin-top: 32px;
+      font-family: var(--serif);
+      font-size: 22px;
+      font-style: italic;
+      color: var(--gold-dark);
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: var(--espresso);
+      color: var(--cream);
+      padding: 65px 8% 25px;
+    }
+
+    .footer-main {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 40px;
+      padding-bottom: 45px;
+    }
+
+    .footer-brand {
+      max-width: 350px;
+    }
+
+    .footer-brand .logo {
+      display: inline-block;
+      margin-bottom: 16px;
+    }
+
+    .footer-brand p {
+      color: var(--sand);
+      font-size: 12px;
+      line-height: 1.9;
+    }
+
+    .footer-links h4 {
+      color: var(--gold-light);
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .footer-links a {
+      display: block;
+      color: var(--sand);
+      font-size: 12px;
+      margin-bottom: 12px;
+      transition: color 0.3s;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-light);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(209, 199, 183, 0.2);
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+      color: var(--sand);
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 800px) {
+      header {
+        padding: 17px 5%;
+      }
+
+      .logo {
+        font-size: 22px;
+        letter-spacing: 3px;
+      }
+
+      nav {
+        gap: 15px;
+      }
+
+      nav a {
+        font-size: 9px;
+        letter-spacing: 1px;
+      }
+
+      .nav-cta {
+        padding: 8px 10px;
+      }
+
+      .hero {
+        min-height: 560px;
+        padding: 85px 7%;
+      }
+
+      .category-grid {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+      }
+
+      .category-card {
+        min-height: 330px;
+      }
+
+      .footer-main {
+        flex-direction: column;
+        gap: 35px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header {
+        flex-direction: column;
+        gap: 13px;
+      }
+
+      nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .hero {
+        min-height: 520px;
+      }
+
+      .hero h1 {
+        font-size: 49px;
+      }
+
+      .intro,
+      .about {
+        padding: 75px 7%;
+      }
+
+      .categories {
+        padding: 20px 6% 75px;
+      }
+
+      .feature {
+        padding: 80px 7%;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-  <a href="#" class="logo">HOMELLIE</a>
+  <div class="gold-line"></div>
 
-  <nav>
-    <a href="#discover">Discover</a>
-    <a href="#about">About</a>
-  </nav>
-</header>
+  <!-- HEADER -->
+  <header>
+    <a href="#home" class="logo">HOMELLIE<span>.</span></a>
 
-<section class="hero">
-  <div class="eyebrow">LITTLE FINDS. LOVELY LIVING.</div>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#categories">The Edit</a>
+      <a href="#about">Our Story</a>
+      <a href="#categories" class="nav-cta">Explore</a>
+    </nav>
+  </header>
 
-  <h1>Discover the little things that make life better.</h1>
+  <!-- HERO -->
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">A Thoughtful Way to Discover</div>
 
-  <p>
-    Thoughtful discoveries for your home, everyday essentials
-    and personal style.
-  </p>
+        <h1>
+          Little Finds.<br>
+          <em>Lovely Living.</em>
+        </h1>
 
-  <a href="#discover" class="button">Explore HOMELLIE</a>
-</section>
+        <p class="hero-description">
+          Discover considered finds for your home, lifestyle and personal style.
+          A collection of little things that make everyday living feel special.
+        </p>
 
-<main>
+        <a href="#categories" class="gold-button">
+          Discover the Edit
+        </a>
 
-<section id="discover">
-  <div class="section-heading">
-    <h2>Discover Our Finds</h2>
-    <p>A collection of thoughtful discoveries is coming soon.</p>
-  </div>
+        <span class="hero-note">Thoughtfully explored · Beautifully discovered</span>
+      </div>
+    </section>
 
-  <div class="empty">
-    <p>Something lovely is on its way.</p>
-  </div>
-</section>
+    <!-- INTRODUCTION -->
+    <section class="intro">
+      <div class="section-label">Welcome to HOMELLIE</div>
 
-<section class="about" id="about">
-  <h2>Welcome to HOMELLIE</h2>
+      <h2>Find beauty in the<br>everyday details.</h2>
 
-  <p>
-    HOMELLIE is all about discovering thoughtful products
-    for everyday living. From home essentials to personal
-    style, we believe the little things make a difference.
-  </p>
-</section>
+      <div class="ornament"></div>
 
-</main>
+      <p>
+        From thoughtful home essentials to everyday lifestyle discoveries,
+        HOMELLIE brings together inspiration and finds worth exploring.
+        Because sometimes, the smallest details make the biggest difference.
+      </p>
+    </section>
 
-<footer>
-  <p>© <span id="year"></span> HOMELLIE. All rights reserved.</p>
-  <p>Little Finds. Lovely Living.</p>
-</footer>
+    <!-- CATEGORIES -->
+    <section class="categories" id="categories">
+      <div class="section-top">
+        <div class="section-label">Explore Our World</div>
+        <h2 class="section-heading">The HOMELLIE Edit</h2>
+      </div>
 
-<script>
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-</script>
+      <div class="category-grid">
+
+        <a href="#about" class="category-card home-card">
+          <span class="category-number">01</span>
+          <div>
+            <div class="section-label">For Your Space</div>
+            <h3>Home Finds</h3>
+            <p>Thoughtful details and discoveries for a more inviting home.</p>
+            <span class="category-link">Explore Collection <span>→</span></span>
+          </div>
+        </a>
+
+        <a href="#about" class="category-card lifestyle-card">
+          <span class="category-number">02</span>
+          <div>
+            <div class="section-label">For Everyday</div>
+            <h3>Lifestyle Finds</h3>
+            <p>Little discoveries that bring ease and inspiration to daily life.</p>
+            <span class="category-link">Explore Collection <span>→</span></span>
+          </div>
+        </a>
+
+        <a href="#about" class="category-card fashion-card">
+          <span class="category-number">03</span>
+          <div>
+            <div class="section-label">For Your Style</div>
+            <h3>Fashion Finds</h3>
+            <p>Simple style discoveries for expressing your everyday self.</p>
+            <span class="category-link">Explore Collection <span>→</span></span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- FEATURE -->
+    <section class="feature">
+      <div class="section-label">The Art of Finding</div>
+
+      <h2>
+        It's not about having more.<br>
+        It's about finding <span>what matters.</span>
+      </h2>
+
+      <p>
+        A considered approach to discovering products, ideas and inspiration
+        that deserve a place in your everyday life.
+      </p>
+
+      <a href="#about" class="outline-button">Discover HOMELLIE</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="about-inner">
+        <div class="section-label">A Little About Us</div>
+
+        <h2>Welcome to our world.</h2>
+
+        <div class="ornament"></div>
+
+        <p>
+          HOMELLIE is a space for discovering interesting products and
+          everyday inspiration across home, lifestyle and fashion.
+          We believe good finds don't need to be complicated.
+          They simply need to feel right.
+        </p>
+
+        <div class="signature">The HOMELLIE Edit</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-main">
+
+      <div class="footer-brand">
+        <a href="#home" class="logo">HOMELLIE<span>.</span></a>
+        <p>
+          Little finds. Lovely living.
+          Discover thoughtful inspiration for your everyday world.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <a href="#home">Home</a>
+        <a href="#categories">The Edit</a>
+        <a href="#about">Our Story</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Discover</h4>
+        <a href="#categories">Home Finds</a>
+        <a href="#categories">Lifestyle Finds</a>
+        <a href="#categories">Fashion Finds</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 HOMELLIE. All rights reserved.</span>
+      <span>Thoughtfully explored. Beautifully discovered.</span>
+    </div>
+  </footer>
+
+  <div class="gold-line"></div>
 
 </body>
 </html>
