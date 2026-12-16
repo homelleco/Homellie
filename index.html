@@ -86,6 +86,21 @@
     .editorial-copy h3{font:400 clamp(29px,3vw,39px)/1.2 var(--serif);margin:12px 0}
     .editorial-copy p{color:var(--muted);font-size:12px;line-height:1.9;margin:0 0 20px}
     .text-link{font-size:9px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;border-bottom:1px solid var(--sage);padding-bottom:5px}
+
+    .product-showcase{max-width:1200px;margin:10px auto 34px;padding:0 6.5%}
+    .product-showcase-heading{text-align:center;margin:0 0 25px}
+    .product-showcase-heading h3{font:400 clamp(28px,3.5vw,38px)/1.2 var(--serif);margin:10px 0}
+    .product-card{max-width:560px;margin:0 auto;background:#F3ECE3;border:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+    .product-card-image{background:#EEE7DC;display:flex;align-items:center;justify-content:center;min-height:250px;padding:14px}
+    .product-card-image img{width:100%;height:100%;max-height:280px;object-fit:contain}
+    .product-card-copy{padding:25px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+    .product-card-copy h4{font:400 24px/1.2 var(--serif);margin:9px 0}
+    .product-price{font-size:20px;font-weight:700;color:var(--espresso);margin:7px 0 12px}
+    .product-card-copy p{font-size:11px;line-height:1.8;color:var(--muted);margin:0 0 15px}
+    .product-specs{font-size:10px;line-height:1.9;color:var(--muted);margin:0 0 18px;padding-left:16px}
+    .product-disclosure{font-size:9px;color:var(--muted);text-align:center;margin:16px auto 0;max-width:560px}
+    @media(max-width:600px){.product-card{grid-template-columns:1fr}.product-card-image{min-height:210px}.product-card-image img{max-height:220px}.product-card-copy{padding:23px}}
+
     .quote-band{padding:95px 8%;text-align:center;background:var(--sage);color:var(--ivory)}
     .quote-band .section-label{color:#E9DDCE}
     .quote-band h2{max-width:780px;margin:15px auto;font:400 clamp(35px,5vw,57px)/1.25 var(--serif)}
@@ -187,6 +202,33 @@
         <div class="editorial-image"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1100&q=85" alt="Calm, neutral home interior" loading="lazy"></div>
         <div class="editorial-copy"><div class="section-label">01 · Home & Living</div><h3>A space that feels like you.</h3><p>Discover home accents, practical essentials, lighting and small details that make a space feel considered, comfortable and personal.</p><a class="text-link" href="#categories">Explore home finds ↗</a></div>
       </article>
+
+      <div class="product-showcase">
+        <div class="product-showcase-heading">
+          <div class="section-label">The HOMELLIE selection</div>
+          <h3>Thoughtful finds for your home.</h3>
+        </div>
+        <article class="product-card">
+          <div class="product-card-image">
+            <img src="images/products/orient-proton.webp" alt="Orient Electric Proton BLDC 1200 mm ceiling fan in Cream Latte with remote" loading="lazy">
+          </div>
+          <div class="product-card-copy">
+            <div class="section-label">Home & Living</div>
+            <h4>Orient Electric Proton BLDC Ceiling Fan</h4>
+            <div class="product-price">₹3,999</div>
+            <p>Energy-efficient 1200 mm ceiling fan with a 5-star BLDC motor, remote control and premium Cream Latte finish.</p>
+            <ul class="product-specs">
+              <li>35W rated power</li>
+              <li>230 CMM air delivery</li>
+              <li>6-speed remote control</li>
+              <li>3-year brand warranty</li>
+            </ul>
+            <a class="button" href="https://link.amazon/B0d0Xh0VK" target="_blank" rel="sponsored nofollow noopener">View product <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <p class="product-disclosure">As an Amazon Associate I earn from qualifying purchases.</p>
+      </div>
+
       <article class="editorial-row" id="electronics">
         <div class="editorial-image"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1100&q=85" alt="Modern headphones and consumer technology" loading="lazy"></div>
         <div class="editorial-copy"><div class="section-label">02 · Electronics</div><h3>Everyday tech, thoughtfully chosen.</h3><p>From useful gadgets to desk and audio essentials, explore technology that makes everyday tasks simpler and more enjoyable.</p><a class="text-link" href="#categories">Explore electronics ↗</a></div>
