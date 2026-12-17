@@ -133,6 +133,12 @@
     }
     @media(max-width:390px){.category-grid{grid-template-columns:1fr}.category-card{min-height:330px}.footer-main{grid-template-columns:1fr}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+    .product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+    .product-grid .product-card{width:100%;grid-template-columns:1fr;grid-template-rows:auto 1fr}
+    .product-grid .product-card-image{min-height:0}
+    .product-grid .product-card-image img{max-height:none;height:auto}
+    .product-grid .product-card-copy{justify-content:flex-start}
+    .product-grid .button{margin-top:auto}
   </style>
 </head>
 <body>
@@ -208,24 +214,44 @@
           <div class="section-label">The HOMELLIE selection</div>
           <h3>Thoughtful finds for your home.</h3>
         </div>
-        <article class="product-card">
-          <div class="product-card-image">
-            <img src="images/products/orient-proton.webp" alt="Orient Electric Proton BLDC 1200 mm ceiling fan in Cream Latte with remote" loading="lazy">
-          </div>
-          <div class="product-card-copy">
-            <div class="section-label">Home & Living</div>
-            <h4>Orient Electric Proton BLDC Ceiling Fan</h4>
-            <div class="product-price">₹3,999</div>
-            <p>Energy-efficient 1200 mm ceiling fan with a 5-star BLDC motor, remote control and premium Cream Latte finish.</p>
-            <ul class="product-specs">
-              <li>35W rated power</li>
-              <li>230 CMM air delivery</li>
-              <li>6-speed remote control</li>
-              <li>3-year brand warranty</li>
-            </ul>
-            <a class="button" href="https://link.amazon/B0d0Xh0VK" target="_blank" rel="sponsored nofollow noopener">View product <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-card-image"><img src="images/products/orient-fan.webp" alt="Orient Electric Proton BLDC Ceiling Fan, 1200mm, Cream Latte" loading="lazy"></div>
+            <div class="product-card-copy">
+              <div class="section-label">Home &amp; Living – Fans &amp; Cooling</div>
+              <h4>Orient Electric Proton BLDC Ceiling Fan, 1200mm, Cream Latte</h4>
+              <p>35W BLDC motor, 230 CMM air delivery, 6-speed remote control and 3-year warranty.</p>
+              <a class="button" href="https://link.amazon/B05MPFKgQ" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-card-image"><img src="images/products/blissbells-chandelier.webp" alt="Blissbells 6-Light Crystal LED Chandelier" loading="lazy"></div>
+            <div class="product-card-copy">
+              <div class="section-label">Home &amp; Living – Lighting</div>
+              <h4>Blissbells 6-Light Crystal LED Chandelier</h4>
+              <p>60W white crystal LED chandelier with a round 5+1 circle design and warm lighting.</p>
+              <a class="button" href="https://www.amazon.in/dp/B09V37J5Y9/ref=cm_sw_r_as_gl_api_gl_i_XEY294BGWWYGMHQ8X5M7?linkCode=ml1&amp;tag=homellieco-21&amp;linkId=c7946f1385fd6da918a745d4c24ddbeb" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-card-image"><img src="images/products/elephantboat-light.webp" alt="ELEPHANTBOAT 36W Four-Ring LED Chandelier" loading="lazy"></div>
+            <div class="product-card-copy">
+              <div class="section-label">Home &amp; Living – Lighting</div>
+              <h4>ELEPHANTBOAT 36W Four-Ring LED Chandelier</h4>
+              <p>36W dimmable flush-mount ceiling light with four white rings, three colour options and remote control.</p>
+              <a class="button" href="https://link.amazon/B0iraAT7T" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-card-image"><img src="images/products/samsung-fridge.webp" alt="Samsung 256L 3 Star Convertible Digital Inverter Frost Free Double Door Refrigerator" loading="lazy"></div>
+            <div class="product-card-copy">
+              <div class="section-label">Home &amp; Living – Refrigerators</div>
+              <h4>Samsung 256L 3 Star Convertible Digital Inverter Frost Free Double Door Refrigerator</h4>
+              <p>2026 model, RT40H30U3FHL, Black DOI finish, convertible freezer and Digital Inverter technology.</p>
+              <a class="button" href="https://www.amazon.in/dp/B0G8JCQVRH/ref=cm_sw_r_as_gl_api_gl_i_ZZ7N737CSK041VHEYCVS?linkCode=ml1&amp;tag=homellieco-21&amp;linkId=b2fd079d778daff77ee739d8cc520e56" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
         <p class="product-disclosure">As an Amazon Associate I earn from qualifying purchases.</p>
       </div>
 
